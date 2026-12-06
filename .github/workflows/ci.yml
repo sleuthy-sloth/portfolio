@@ -36,11 +36,20 @@ jobs:
       - name: Validate Wrangler config
         run: npx wrangler deploy --dry-run
 
-      # Check external links in the built site for 404s / dead references.
+      # Catches external links in the built site for 404s / dead references.
+      #
+      # --root-dir resolves the site's root-relative hrefs (/projects, /about)
+      # against the export; without it lychee errors on every one of them.
+      # Those resolve to file:// which the scheme filter then drops, so this
+      # checks real outbound links only — internal routes are covered by the
+      # build, and the export itself relies on Cloudflare's clean URLs.
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress './out/**/*.html'
+          args: >-
+            --verbose --no-progress --root-dir ./out
+            --scheme https --scheme http --exclude-mail
+            './out/**/*.html'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
