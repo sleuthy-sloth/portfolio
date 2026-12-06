@@ -43,12 +43,16 @@ jobs:
       # Those resolve to file:// which the scheme filter then drops, so this
       # checks real outbound links only — internal routes are covered by the
       # build, and the export itself relies on Cloudflare's clean URLs.
+      #
+      # 999 is LinkedIn's standard answer to a bot; it is not a dead page, so
+      # accepting it keeps the profile link under check instead of excluded.
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --verbose --no-progress --root-dir ./out
             --scheme https --scheme http
+            --accept 200,203,206,429,999
             './out/**/*.html'
           fail: true
         env:
