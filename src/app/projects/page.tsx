@@ -1,7 +1,7 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
-import Link from "next/link";
+import ProjectTile from "@/components/ProjectTile";
 import type { Metadata } from "next";
 import { projects } from "@/content/projects";
 
@@ -47,53 +47,7 @@ export default function ProjectsPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {projects.map((p, i) => (
-                <ScrollReveal key={p.slug} delay={i * 0.06}>
-                  <article className="border border-[var(--color-border)] p-7 flex flex-col h-full">
-                    <div className="flex items-center justify-between mb-2">
-                      <p className="text-[10px] font-bold uppercase tracking-[2px] text-[var(--color-accent)]">
-                        {p.category}
-                      </p>
-                      <span className="text-[10px] font-bold uppercase tracking-[2px] text-[var(--color-text-muted)] border border-[var(--color-border)] px-2 py-0.5">
-                        {p.status}
-                      </span>
-                    </div>
-                    <h2 className="text-xl font-bold mb-3">{p.name}</h2>
-                    <p className="text-[15px] text-[var(--color-text-muted)] leading-relaxed mb-5 flex-1">
-                      {p.oneLine}
-                    </p>
-                    <div className="flex flex-wrap gap-2 mb-5">
-                      {p.technologies.slice(0, 5).map((t) => (
-                        <span
-                          key={t}
-                          className="border border-[var(--color-border)] bg-[var(--color-bg-alt)] px-[10px] py-[3px] text-[11px] text-[var(--color-text-muted)] rounded-sm"
-                        >
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-                    <div className="flex flex-wrap gap-3 mt-auto">
-                      <Link
-                        href={`/projects/${p.slug}`}
-                        className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent)] hover:text-white transition-colors"
-                      >
-                        Case Study
-                      </Link>
-                      {p.links.map((l) =>
-                        l.external ? (
-                          <a
-                            key={l.href}
-                            href={l.href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-block border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
-                          >
-                            {l.label}
-                          </a>
-                        ) : null,
-                      )}
-                    </div>
-                  </article>
-                </ScrollReveal>
+                <ProjectTile key={p.slug} project={p} showStatus delay={i * 0.06} />
               ))}
             </div>
           </div>

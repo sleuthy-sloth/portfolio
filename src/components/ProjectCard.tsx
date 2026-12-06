@@ -108,7 +108,7 @@ export default function ProjectCard({
                 rel="noopener noreferrer"
                 className={`inline-block border-2 px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] transition-all duration-300 ${
                   i === 0 && isFeatured
-                    ? "border-[var(--color-accent)] text-[var(--color-accent)] hover:bg-[var(--color-accent)] hover:text-white"
+                    ? "border-[var(--color-accent)] text-[var(--color-accent)] hover:bg-[var(--color-accent-btn)] hover:text-[var(--color-accent-btn-fg)]"
                     : "border-[var(--color-text)] text-[var(--color-text)] hover:bg-[var(--color-text)] hover:text-white"
                 }`}
               >
@@ -120,7 +120,7 @@ export default function ProjectCard({
                 href={link.href}
                 className={`inline-block border-2 px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] transition-all duration-300 ${
                   i === 0 && isFeatured
-                    ? "border-[var(--color-accent)] text-[var(--color-accent)] hover:bg-[var(--color-accent)] hover:text-white"
+                    ? "border-[var(--color-accent)] text-[var(--color-accent)] hover:bg-[var(--color-accent-btn)] hover:text-[var(--color-accent-btn-fg)]"
                     : "border-[var(--color-text)] text-[var(--color-text)] hover:bg-[var(--color-text)] hover:text-white"
                 }`}
               >

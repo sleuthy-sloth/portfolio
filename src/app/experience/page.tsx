@@ -110,7 +110,7 @@ export default function ExperiencePage() {
                       {r.bullets.map((b) => (
                         <li
                           key={b}
-                          className="text-[15px] text-[var(--color-text-muted)] leading-relaxed pl-4 relative before:absolute before:left-0 before:top-2.5 before:w-1 before:h-1 before:bg-[var(--color-accent)] before:rounded-full"
+                          className="text-[15px] text-[var(--color-text-muted)] leading-relaxed pl-4 relative before:absolute before:left-0 before:top-2.5 before:w-1 before:h-1 before:bg-[var(--color-accent-btn)] before:rounded-full"
                         >
                           {b}
                         </li>
@@ -128,7 +128,7 @@ export default function ExperiencePage() {
                 </p>
                 <Link
                   href="/resume"
-                  className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                  className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                 >
                   View Resume
                 </Link>

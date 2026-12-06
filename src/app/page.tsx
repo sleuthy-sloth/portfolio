@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import ProjectTile from "@/components/ProjectTile";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     title: "Steven Koehl — Technical Leadership. Engineering Experience. Software That Solves Problems.",
     description:
       "Experienced technical professional transitioning from the U.S. Air Force into engineering, software development, and systems improvement.",
-    images: ["/assets/photo-og.jpg"],
+    images: ["/assets/og-image.png"],
   },
 };
 
@@ -50,7 +51,8 @@ const capabilities = [
 ];
 
 export default function HomePage() {
-  const selected = featuredProjects.slice(0, 4);
+  // Every featured project, so the homepage and /projects list the same set.
+  const selected = featuredProjects;
 
   return (
     <>
@@ -58,8 +60,8 @@ export default function HomePage() {
 
       <main className="flex-1" id="main-content">
         {/* Hero */}
-        <section className="px-6 pt-[calc(var(--nav-height)+64px)] pb-20">
-          <div className="mx-auto max-w-[1100px] grid grid-cols-1 md:grid-cols-[1fr_260px] gap-12 items-center">
+        <section className="px-6 pb-16 pt-[calc(var(--nav-height)+20px)] md:pb-20 md:pt-[calc(var(--nav-height)+64px)]">
+          <div className="mx-auto grid max-w-[1100px] grid-cols-1 items-center gap-6 md:grid-cols-[1fr_260px] md:gap-12">
             <div>
               <ScrollReveal>
                 <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
@@ -72,29 +74,29 @@ export default function HomePage() {
                 </h1>
               </ScrollReveal>
               <ScrollReveal delay={0.15}>
-                <div className="w-12 h-1 bg-[var(--color-accent)] mb-6" />
+                <div className="w-12 h-1 bg-[var(--color-accent-btn)] mb-6" />
               </ScrollReveal>
               <ScrollReveal delay={0.2}>
-                <p className="text-[17px] text-[var(--color-text-muted)] max-w-[560px] leading-relaxed mb-4">
+                <p className="mb-4 max-w-[560px] text-[15px] leading-relaxed text-[var(--color-text-muted)] md:text-[17px]">
                   I&apos;m an aerospace engineering professional and software developer with 18 years of experience in technical operations, systems management, and engineering leadership. My background combines hands-on technical experience, engineering education, organizational leadership, and independent software development. I specialize in solving complex technical problems, improving operational processes, and building practical solutions.
                 </p>
               </ScrollReveal>
               <ScrollReveal delay={0.25}>
-                <p className="text-[13px] font-bold uppercase tracking-[2px] text-[var(--color-text-muted)] mb-10">
+                <p className="mb-6 text-[12px] font-bold uppercase tracking-[1.5px] text-[var(--color-text-muted)] md:mb-10 md:text-[13px] md:tracking-[2px]">
                   U.S. Air Force Technical Sergeant &middot; M.S. Aeronautical Engineering &middot; Engineering &amp; Technical Leadership (primary) &middot; Software &amp; Emerging Technology (secondary)
                 </p>
               </ScrollReveal>
               <ScrollReveal delay={0.3}>
-                <div className="flex flex-wrap gap-3">
+                <div className="grid grid-cols-2 gap-3 sm:max-w-[520px]">
                   <Link
                     href="/resume"
-                    className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                    className="block w-full text-center bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:opacity-85 transition-opacity"
                   >
                     Download Resume
                   </Link>
                   <Link
                     href="/projects"
-                    className="inline-block border-2 border-[var(--color-text)] text-[var(--color-text)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-text)] text-[var(--color-text)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
                   >
                     View Projects
                   </Link>
@@ -102,7 +104,7 @@ export default function HomePage() {
                     href="https://github.com/sleuthy-sloth"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
                   >
                     GitHub
                   </a>
@@ -110,7 +112,7 @@ export default function HomePage() {
                     href="https://www.linkedin.com/in/steven-koehl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
                   >
                     LinkedIn
                   </a>
@@ -118,15 +120,16 @@ export default function HomePage() {
               </ScrollReveal>
             </div>
 
-            {/* Portrait */}
-            <ScrollReveal delay={0.2}>
-              <div className="relative aspect-[4/5] bg-[var(--color-border)] overflow-hidden max-w-[260px] mx-auto md:mx-0 md:ml-auto">
+            {/* Portrait — first on phones so the opening screen carries more
+                than a name; second column on desktop. */}
+            <ScrollReveal delay={0.2} className="order-first mx-auto w-[120px] md:order-none md:mx-0 md:ml-auto md:w-full md:max-w-[260px]">
+              <div className="relative aspect-[4/5] bg-[var(--color-border)] overflow-hidden">
                 <Image
                   src="/assets/photo.webp"
                   alt="Steven Koehl, professional portrait"
                   fill
                   className="object-cover"
-                  sizes="260px"
+                  sizes="(max-width: 768px) 120px, 260px"
                   priority
                 />
               </div>
@@ -135,8 +138,8 @@ export default function HomePage() {
         </section>
 
         {/* Professional snapshot */}
-        <section className="bg-[var(--color-bg-alt)] border-y border-[var(--color-border)]">
-          <div className="mx-auto max-w-[1100px] px-6 py-16">
+        <section className="border-y border-[var(--color-border)] bg-[var(--color-bg-alt)] px-6 py-16">
+          <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
               <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-8">
                 Professional Snapshot
@@ -162,8 +165,14 @@ export default function HomePage() {
               ))}
             </div>
             <ScrollReveal delay={0.4}>
-              <p className="text-[11px] text-[var(--color-text-muted)] mt-6 italic">
-                Figures reflect documented responsibilities; verification notes in docs/CONTENT-QUESTIONS.md.
+              <p className="mt-6 text-[12px] text-[var(--color-text-muted)]">
+                Each figure comes from a documented assignment.{" "}
+                <Link
+                  href="/experience"
+                  className="font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] transition-opacity hover:opacity-80"
+                >
+                  Read the experience record &rarr;
+                </Link>
               </p>
             </ScrollReveal>
           </div>
@@ -184,7 +193,7 @@ export default function HomePage() {
               </h2>
             </ScrollReveal>
 
-            <div className="space-y-10">
+            <div className="grid grid-cols-1 gap-x-10 gap-y-8 md:grid-cols-2">
               {[
                 {
                   title: "$35M equipment and asset management responsibility",
@@ -206,7 +215,7 @@ export default function HomePage() {
                 <ScrollReveal key={a.title} delay={i * 0.06}>
                   <article className="border-l-2 border-[var(--color-accent)] pl-6">
                     <h3 className="text-lg font-bold mb-2">{a.title}</h3>
-                    <p className="text-[15px] text-[var(--color-text-muted)] leading-relaxed">
+                    <p className="max-w-[68ch] text-[15px] leading-relaxed text-[var(--color-text-muted)]">
                       {a.body}
                     </p>
                   </article>
@@ -231,45 +240,7 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {selected.map((p, i) => (
-                <ScrollReveal key={p.slug} delay={i * 0.08}>
-                  <article className="border border-[var(--color-border)] p-7 flex flex-col h-full">
-                    <p className="text-[10px] font-bold uppercase tracking-[2px] text-[var(--color-accent)] mb-2">
-                      {p.category}
-                    </p>
-                    <h3 className="text-xl font-bold mb-3">{p.name}</h3>
-                    <p className="text-[15px] text-[var(--color-text-muted)] leading-relaxed mb-5 flex-1">
-                      {p.oneLine}
-                    </p>
-                    <div className="flex flex-wrap gap-2 mb-5">
-                      {p.technologies.slice(0, 4).map((t) => (
-                        <span
-                          key={t}
-                          className="border border-[var(--color-border)] bg-[var(--color-bg-alt)] px-[10px] py-[3px] text-[11px] text-[var(--color-text-muted)] rounded-sm"
-                        >
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-                    <div className="flex flex-wrap gap-3 mt-auto">
-                      <Link
-                        href={`/projects/${p.slug}`}
-                        className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent)] hover:text-white transition-colors"
-                      >
-                        Case Study
-                      </Link>
-                      {p.links.find((l) => l.external) && (
-                        <a
-                          href={p.links.find((l) => l.external)!.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-block border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
-                        >
-                          {p.links.find((l) => l.external)!.label}
-                        </a>
-                      )}
-                    </div>
-                  </article>
-                </ScrollReveal>
+                <ProjectTile key={p.slug} project={p} delay={i * 0.06} />
               ))}
             </div>
 
@@ -383,26 +354,31 @@ export default function HomePage() {
             </ScrollReveal>
             <ScrollReveal delay={0.15}>
               <p className="text-[17px] text-[var(--color-text-muted)]">
-                Embry-Riddle Aeronautical University
+                Embry-Riddle Aeronautical University &middot; 2021
               </p>
+            </ScrollReveal>
+            <ScrollReveal delay={0.2}>
+              <p className="mt-4 max-w-[68ch] text-[15px] leading-relaxed text-[var(--color-text-muted)]">
+                Graduate coursework in aeronautics and aerospace systems, completed while serving as an avionics technician and technical instructor. Preceded by a B.S. in Aeronautical Engineering (2019).
+              </p>
+            </ScrollReveal>
+            <ScrollReveal delay={0.25}>
+              <div className="mt-8">
+                <Link
+                  href="/education"
+                  className="inline-flex items-center gap-1.5 text-[13px] font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] transition-opacity hover:opacity-80"
+                >
+                  Education and certifications &rarr;
+                </Link>
+              </div>
             </ScrollReveal>
           </div>
         </section>
 
-        {/* About teaser */}
+        {/* About teaser — the portrait already appears in the hero, so this
+            section leads with the words. */}
         <section className="px-6 py-24">
-          <div className="mx-auto max-w-[1100px] grid grid-cols-1 md:grid-cols-[260px_1fr] gap-12 items-start">
-            <ScrollReveal>
-              <div className="relative aspect-square bg-[var(--color-border)] overflow-hidden max-w-[260px] mx-auto md:mx-0">
-                <Image
-                  src="/assets/photo.webp"
-                  alt="Steven Koehl"
-                  fill
-                  className="object-cover"
-                  sizes="260px"
-                />
-              </div>
-            </ScrollReveal>
+          <div className="mx-auto max-w-[1100px]">
             <div>
               <ScrollReveal>
                 <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
@@ -448,7 +424,7 @@ export default function HomePage() {
               <div className="flex flex-wrap gap-3 justify-center">
                 <Link
                   href="/contact"
-                  className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                  className="inline-block bg-[var(--color-accent-strong)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] text-[var(--color-accent-on-strong)] transition-opacity hover:opacity-85"
                 >
                   Get in Touch
                 </Link>

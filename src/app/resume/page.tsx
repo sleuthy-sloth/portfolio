@@ -50,7 +50,7 @@ export default function ResumePage() {
                   href={resume.pdfPath}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                  className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                 >
                   Download PDF (Steven-Koehl-Resume.pdf)
                 </a>

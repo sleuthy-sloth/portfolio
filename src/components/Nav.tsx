@@ -50,8 +50,11 @@ export default function Nav({ links, resumeHref }: NavProps) {
 
   return (
     <>
-      <nav className="fixed top-0 left-0 right-0 z-50 h-16 border-b border-[var(--color-border)] bg-[var(--color-bg)]/97 backdrop-blur-sm">
-        <div className="mx-auto flex h-full max-w-[1100px] items-center justify-between px-6">
+      {/* Padding lives on the fixed bar, max-width on the inner row — the same
+          order as every page section, so the nav lines up with the content edge
+          instead of sitting one gutter (24px) further right. */}
+      <nav className="fixed top-0 left-0 right-0 z-50 h-16 border-b border-[var(--color-border)] bg-[var(--color-bg)]/97 px-6 backdrop-blur-sm">
+        <div className="mx-auto flex h-full max-w-[1100px] items-center justify-between">
           {/* Name — returns to landing */}
           <Link
             href="/"
@@ -84,7 +87,7 @@ export default function Nav({ links, resumeHref }: NavProps) {
                 <li>
                   <Link
                     href={resumeHref}
-                    className="inline-block bg-[var(--color-accent)] text-white px-4 py-2 text-[11px] font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                    className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-2 text-[11px] font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                   >
                     Resume
                   </Link>
@@ -136,7 +139,7 @@ export default function Nav({ links, resumeHref }: NavProps) {
           aria-label="Site menu"
           className="md:hidden fixed inset-0 top-16 z-40 overflow-y-auto bg-[var(--color-bg)]"
         >
-          <div className="flex min-h-full flex-col items-center justify-center gap-8 px-6 py-10 pb-[max(env(safe-area-inset-bottom),2rem)]">
+          <div className="flex min-h-full flex-col items-center gap-5 px-6 py-6 pb-[max(env(safe-area-inset-bottom),2rem)]">
             {links?.map((link) => (
               <Link
                 key={link.href}
@@ -156,7 +159,7 @@ export default function Nav({ links, resumeHref }: NavProps) {
             {resumeHref && (
               <Link
                 href={resumeHref}
-                className="mt-2 inline-block bg-[var(--color-accent)] text-white px-7 py-3 text-xs font-bold uppercase tracking-[2px]"
+                className="mt-2 w-full max-w-[280px] bg-[var(--color-accent-btn)] px-7 py-3 text-center text-xs font-bold uppercase tracking-[2px] text-[var(--color-accent-btn-fg)]"
                 onClick={() => setOpen(false)}
               >
                 Resume

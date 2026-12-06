@@ -70,7 +70,7 @@ export default function SkillsGrid() {
                 {group.items.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-[var(--color-text-muted)] pl-3 relative before:absolute before:left-0 before:top-2 before:w-1 before:h-1 before:bg-[var(--color-accent)] before:rounded-full"
+                    className="text-sm text-[var(--color-text-muted)] pl-3 relative before:absolute before:left-0 before:top-2 before:w-1 before:h-1 before:bg-[var(--color-accent-btn)] before:rounded-full"
                   >
                     {item}
                   </li>

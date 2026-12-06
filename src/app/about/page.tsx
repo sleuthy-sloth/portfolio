@@ -66,7 +66,7 @@ export default function AboutPage() {
                 </ScrollReveal>
                 <ScrollReveal delay={0.25}>
                   <p>
-                    My strongest selling point is the combination of extensive technical experience, aerospace and avionics knowledge, engineering education, leadership, program management, software development, AI integration, and process improvement. I do not present myself as exclusively a junior software developer; I present myself as an experienced technical professional whose software projects demonstrate that those capabilities extend into modern software and infrastructure.
+                    What I bring to software work is eighteen years of diagnosing systems where a wrong answer costs a mission. The habit carries straight into code: I test against known-good output before I trust a result, and I design for whoever has to maintain it next. Alongside my Air Force work I have designed and built five applications of my own in C++, TypeScript, and Python, all published on GitHub.
                   </p>
                 </ScrollReveal>
                 <ScrollReveal delay={0.3}>
@@ -106,7 +106,7 @@ export default function AboutPage() {
                 <div className="mt-10 flex flex-wrap gap-3">
                   <Link
                     href="/experience"
-                    className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent)] hover:text-white transition-colors"
+                    className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-5 py-[10px] text-[11px] font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent-btn)] hover:text-[var(--color-accent-btn-fg)] transition-colors"
                   >
                     Experience
                   </Link>

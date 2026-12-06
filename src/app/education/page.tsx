@@ -42,10 +42,10 @@ export default function EducationPage() {
               <article className="border-l-2 border-[var(--color-accent)] pl-6 mb-12">
                 <h2 className="text-xl font-bold mb-1">Master of Science in Aeronautical Engineering</h2>
                 <p className="text-[13px] text-[var(--color-text-muted)] mb-4">
-                  Embry-Riddle Aeronautical University
+                  Embry-Riddle Aeronautical University &middot; 2021
                 </p>
-                <p className="text-[15px] text-[var(--color-text-muted)] leading-relaxed">
-                  Graduate study in aeronautical engineering, complementing 18 years of hands-on aerospace maintenance and technical operations experience.
+                <p className="max-w-[68ch] text-[15px] leading-relaxed text-[var(--color-text-muted)]">
+                  Graduate coursework in aeronautics and aerospace systems, completed while serving as an avionics technician and technical instructor. Preceded by a B.S. in Aeronautical Engineering (2019).
                 </p>
               </article>
             </ScrollReveal>
@@ -69,9 +69,11 @@ export default function EducationPage() {
                 <h2 className="text-xs font-bold uppercase tracking-[2px] text-[var(--color-text)] mb-4 pb-2 border-b border-[var(--color-border)]">
                   Certifications
                 </h2>
-                <p className="text-[15px] text-[var(--color-text-muted)]">
-                  Additional certifications to be added after verification. See docs/CONTENT-QUESTIONS.md.
-                </p>
+                <ul className="space-y-2 text-[15px] text-[var(--color-text-muted)]">
+                  <li>Active DoD Secret clearance</li>
+                  <li>Contracting Officer Representative (COR)</li>
+                  <li>Instructional System Design (ISD)</li>
+                </ul>
               </section>
             </ScrollReveal>
 
@@ -79,7 +81,7 @@ export default function EducationPage() {
               <div className="mt-12">
                 <Link
                   href="/resume"
-                  className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                  className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                 >
                   View Resume
                 </Link>

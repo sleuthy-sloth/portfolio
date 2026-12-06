@@ -333,7 +333,7 @@ export default function CommandPalette() {
                     }}
                     className={`w-full flex items-center gap-3 px-3 py-2.5 rounded text-left transition-colors ${
                       isSelected
-                        ? "bg-[var(--color-accent)] text-white"
+                        ? "bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)]"
                         : "text-[var(--color-text)] hover:bg-[var(--color-bg-alt)]"
                     }`}
                   >

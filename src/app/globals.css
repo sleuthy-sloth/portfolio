@@ -18,14 +18,25 @@
 
   /* Text */
   --color-text: #242522;
-  --color-text-muted: #70716B;
+  /* Darkened from #70716B (4.3:1) so small labels and chips clear WCAG AA. */
+  --color-text-muted: #5C5D57;
 
   /* Borders */
   --color-border: #D8D5CC;
 
-  /* Accent — burnt red (use sparingly) */
+  /* Accent — deep navy used for eyebrow labels, links and borders */
   --color-accent: #1F3864;
   --color-accent-hover: #152849;
+
+  /* Solid accent button: its own fill/foreground pair so dark mode can keep
+     link text legible without leaving unpairable white-on-light-blue. */
+  --color-accent-btn: #1F3864;
+  --color-accent-btn-fg: #FFFFFF;
+
+  /* Light steel blue — for the always-near-black contact band, where navy
+     would collapse into the background. Same in both themes. */
+  --color-accent-strong: #8FB3EA;
+  --color-accent-on-strong: #101318;
 
   /* Secondary accent — brass */
   --color-brass: #4A6FA5;
@@ -48,8 +59,15 @@
   --color-bg: #20221F;
   --color-bg-alt: #2A2C28;
   --color-text: #F2F0E9;
-  --color-text-muted: #A8A59C;
+  --color-text-muted: #B4B1A6;
   --color-border: #3A3A36;
+  /* Navy (#1F3864) is invisible at 1.4:1 on these surfaces. Flip the accent
+     to a light steel blue so eyebrows, "Case Study" labels and chips read. */
+  --color-accent: #8FB3EA;
+  --color-accent-hover: #A8C7F2;
+  --color-accent-btn: #8FB3EA;
+  --color-accent-btn-fg: #101318;
+  --color-brass: #8FB3EA;
   --color-dark-surface: #151614;
   --color-dark-border: #2A2C28;
 }
@@ -118,6 +136,22 @@ body {
 /* Ensure GPU-composited animations don't trigger repaint */
 [data-scroll-reveal] {
   will-change: transform, opacity;
+}
+
+/* ── Reveal safety net ──────────────────────────── */
+
+/*
+ * Guard against content that stays invisible: with reduced motion there is no
+ * transform and no fade, ever. !important beats the inline opacity that
+ * Framer Motion writes. (Elements above the fold skip the reveal altogether —
+ * see ScrollReveal — so nothing waits on JS to become readable.)
+ */
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
 
 /* ── Writing Identity Overrides ─────────────────── */

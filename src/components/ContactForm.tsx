@@ -120,7 +120,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={pending}
-        className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity disabled:opacity-50"
+        className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity disabled:opacity-50"
       >
         {pending ? "Sending..." : "Send Message"}
       </button>

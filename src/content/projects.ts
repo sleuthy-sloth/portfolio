@@ -41,6 +41,7 @@ export const projects: Project[] = [
     links: [
       { href: "https://github.com/sleuthy-sloth/clivus", label: "Source Code", external: true },
     ],
+    screenshot: { src: "/assets/clivus-screenshot.webp", alt: "Clivus DICOM viewer showing a re-windowed CT series on Windows" },
     featured: true,
     problem:
       "On Windows, the platform most of the medical and research world runs on, the realistic DICOM viewer options are locked-down PACS workstations, subscription seats priced for hospitals, feature-limited editions, or manual pixel extraction. macOS has had twenty years of serious free DICOM tooling; Windows has not.",
@@ -118,6 +119,9 @@ export const projects: Project[] = [
     links: [
       { href: "https://github.com/sleuthy-sloth/opennarrator", label: "Source Code", external: true },
     ],
+    // TODO(screenshot): no screenshot exists for this one yet. Drop a 16:10
+    // image at public/assets/opennarrator-screenshot.webp and add the
+    // `screenshot` field above — the card picks it up automatically.
     featured: true,
     problem:
       "Audiobooks are expensive ($15-30 per title) and TTS services charge per character while holding data on their servers. There was no tool that runs entirely on the user's own machine, uses open-source models, and produces professional-grade chaptered M4B files.",

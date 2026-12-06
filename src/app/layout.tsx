@@ -31,7 +31,22 @@ export const metadata: Metadata = {
     title: "Steven Koehl — Engineering Complex Systems. Building Practical Solutions.",
     description: "USAF TSgt and software developer. Open-source projects, military service, and writing.",
     url: SITE_URL,
-    images: [`${SITE_URL}/assets/photo-og.jpg`],
+    siteName: "Steven Koehl",
+    images: [
+      {
+        url: `${SITE_URL}/assets/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: "Steven Koehl — Engineering Complex Systems. Building Practical Solutions.",
+      },
+    ],
+  },
+  // LinkedIn, Slack and iMessage all read twitter:* for their preview cards.
+  twitter: {
+    card: "summary_large_image",
+    title: "Steven Koehl — Engineering Complex Systems. Building Practical Solutions.",
+    description: "USAF TSgt and software developer. Open-source projects, military service, and writing.",
+    images: [`${SITE_URL}/assets/og-image.png`],
   },
 };
 
@@ -131,6 +146,10 @@ export default function RootLayout({
         <style>{`#skip-link:focus { top: 8px; }`}</style>
         {/* PWA manifest */}
         <link rel="manifest" href="/manifest.json" />
+        {/* Without JS the reveal wrappers would stay at opacity 0. */}
+        <noscript>
+          <style>{`[data-scroll-reveal]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         <meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)" />
         <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
       </head>
@@ -138,7 +157,7 @@ export default function RootLayout({
         <a
           id="skip-link"
           href="#main-content"
-          className="sr-only absolute top-[-100px] left-4 z-[100] bg-[var(--color-accent)] text-white px-4 py-3 rounded text-sm font-bold focus:not-sr-only focus:static transition-[top] duration-100"
+          className="sr-only absolute top-[-100px] left-4 z-[100] bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-3 rounded text-sm font-bold focus:not-sr-only focus:static transition-[top] duration-100"
         >
           Skip to main content
         </a>

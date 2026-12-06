@@ -29,7 +29,7 @@ export default function Error({
         <div className="flex flex-wrap gap-4 justify-center">
           <button
             onClick={reset}
-            className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+            className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
           >
             Try Again
           </button>

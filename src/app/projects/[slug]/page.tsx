@@ -54,7 +54,7 @@ export default async function ProjectCaseStudy({
               </h1>
               <Link
                 href="/projects"
-                className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px]"
+                className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px]"
               >
                 Back to Projects
               </Link>
@@ -113,7 +113,7 @@ export default async function ProjectCaseStudy({
                       href={l.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                      className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                     >
                       {l.label}
                     </a>
@@ -121,7 +121,7 @@ export default async function ProjectCaseStudy({
                     <Link
                       key={l.href}
                       href={l.href}
-                      className="inline-block bg-[var(--color-accent)] text-white px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
+                      className="inline-block bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:opacity-85 transition-opacity"
                     >
                       {l.label}
                     </Link>

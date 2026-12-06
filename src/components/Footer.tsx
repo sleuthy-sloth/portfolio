@@ -41,7 +41,7 @@ export default function Footer() {
         </Link>
         <Link
           href="/writing"
-          className="inline-block text-[13px] font-medium text-[var(--color-gold)] hover:text-[var(--color-gold-light)] transition-colors py-2 min-h-[44px] min-w-[44px]"
+          className="inline-block text-[13px] font-medium text-[var(--color-text-muted)] hover:text-[var(--color-accent)] transition-colors py-2 min-h-[44px] min-w-[44px]"
         >
           Writing
         </Link>
