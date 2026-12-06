@@ -48,7 +48,7 @@ jobs:
         with:
           args: >-
             --verbose --no-progress --root-dir ./out
-            --scheme https --scheme http --exclude-mail
+            --scheme https --scheme http
             './out/**/*.html'
           fail: true
         env:
