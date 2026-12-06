@@ -253,7 +253,7 @@ export default function OpenNarratorPage() {
                   Source Code
                 </a>
                 <a
-                  href="https://github.com/marketplace/actions/opennarrator-action"
+                  href="https://github.com/sleuthy-sloth/opennarrator-action"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block border-2 border-[var(--color-text)] text-[var(--color-text)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-text)] hover:text-white transition-colors"
