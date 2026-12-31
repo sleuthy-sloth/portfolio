@@ -29,9 +29,7 @@ export default function ContactPage() {
         <section className="px-6 pt-[calc(var(--nav-height)+64px)] pb-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
-                Contact
-              </p>
+              <p className="eyebrow">Contact</p>
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
               <h1 className="text-[clamp(32px,5vw,52px)] font-black tracking-[-1px] mb-6">

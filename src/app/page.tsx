@@ -64,9 +64,7 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 items-center gap-6 md:grid-cols-[1fr_260px] md:gap-12">
             <div>
               <ScrollReveal>
-                <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
-                  Engineering Complex Systems. Building Practical Solutions.
-                </p>
+                <p className="eyebrow">Engineering complex systems. Building practical solutions.</p>
               </ScrollReveal>
               <ScrollReveal delay={0.1}>
                 <h1 className="text-[clamp(40px,7vw,76px)] font-black leading-[0.95] tracking-[-2px] mb-6">
@@ -88,12 +86,13 @@ export default function HomePage() {
               </ScrollReveal>
               <ScrollReveal delay={0.3}>
                 <div className="grid grid-cols-2 gap-3 sm:max-w-[520px]">
-                  <Link
-                    href="/resume"
+                  <a
+                    href="/assets/Steven-Koehl-Resume.pdf"
+                    download
                     className="block w-full text-center bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:opacity-85 transition-opacity"
                   >
-                    Download Resume
-                  </Link>
+                    Download Resume (PDF)
+                  </a>
                   <Link
                     href="/projects"
                     className="block w-full text-center border-2 border-[var(--color-text)] text-[var(--color-text)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
@@ -120,9 +119,9 @@ export default function HomePage() {
               </ScrollReveal>
             </div>
 
-            {/* Portrait — first on phones so the opening screen carries more
-                than a name; second column on desktop. */}
-            <ScrollReveal delay={0.2} className="order-first mx-auto w-[120px] md:order-none md:mx-0 md:ml-auto md:w-full md:max-w-[260px]">
+            {/* Portrait — second column on desktop; on phones it follows
+                the intro copy and buttons in natural flow. */}
+            <ScrollReveal delay={0.2} className="mx-auto w-[120px] md:mx-0 md:ml-auto md:w-full md:max-w-[260px]">
               <div className="relative aspect-[4/5] bg-[var(--color-border)] overflow-hidden">
                 <Image
                   src="/assets/photo.webp"
@@ -141,7 +140,7 @@ export default function HomePage() {
         <section className="border-y border-[var(--color-border)] bg-[var(--color-bg-alt)] px-6 py-16">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-8">
+              <p className="eyebrow eyebrow-caps mb-8">
                 Professional Snapshot
               </p>
             </ScrollReveal>
@@ -171,7 +170,7 @@ export default function HomePage() {
                   href="/experience"
                   className="font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] transition-opacity hover:opacity-80"
                 >
-                  Read the experience record &rarr;
+                  Read the experience record
                 </Link>
               </p>
             </ScrollReveal>
@@ -183,7 +182,7 @@ export default function HomePage() {
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Selected Professional Achievements
               </p>
             </ScrollReveal>
@@ -228,7 +227,7 @@ export default function HomePage() {
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Selected Work
               </p>
             </ScrollReveal>
@@ -250,7 +249,7 @@ export default function HomePage() {
                   href="/projects"
                   className="inline-flex items-center gap-1.5 text-[13px] font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] hover:opacity-80 transition-opacity"
                 >
-                  View all projects &rarr;
+                  View all projects
                 </Link>
               </div>
             </ScrollReveal>
@@ -261,7 +260,7 @@ export default function HomePage() {
         <section className="bg-[var(--color-bg-alt)] border-y border-[var(--color-border)] px-6 py-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Experience
               </p>
             </ScrollReveal>
@@ -298,7 +297,7 @@ export default function HomePage() {
                   href="/experience"
                   className="inline-flex items-center gap-1.5 text-[13px] font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] hover:opacity-80 transition-opacity"
                 >
-                  Full experience &rarr;
+                  Full experience
                 </Link>
               </div>
             </ScrollReveal>
@@ -309,7 +308,7 @@ export default function HomePage() {
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Capabilities
               </p>
             </ScrollReveal>
@@ -343,7 +342,7 @@ export default function HomePage() {
         <section className="bg-[var(--color-bg-alt)] border-y border-[var(--color-border)] px-6 py-20">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Education
               </p>
             </ScrollReveal>
@@ -368,7 +367,7 @@ export default function HomePage() {
                   href="/education"
                   className="inline-flex items-center gap-1.5 text-[13px] font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] transition-opacity hover:opacity-80"
                 >
-                  Education and certifications &rarr;
+                  Education and certifications
                 </Link>
               </div>
             </ScrollReveal>
@@ -381,7 +380,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-[1100px]">
             <div>
               <ScrollReveal>
-                <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+                <p className="eyebrow eyebrow-caps">
                   About
                 </p>
               </ScrollReveal>
@@ -400,7 +399,7 @@ export default function HomePage() {
                   href="/about"
                   className="inline-flex items-center gap-1.5 text-[13px] font-bold uppercase tracking-[1.5px] text-[var(--color-accent)] hover:opacity-80 transition-opacity"
                 >
-                  More about me &rarr;
+                  More about me
                 </Link>
               </ScrollReveal>
             </div>

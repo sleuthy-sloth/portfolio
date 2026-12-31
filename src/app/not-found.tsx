@@ -13,9 +13,7 @@ export default function NotFound() {
       <main className="flex-1" id="main-content">
         <section className="flex min-h-[60vh] items-center justify-center px-6 pt-[calc(var(--nav-height)+48px)] pb-12">
           <div className="max-w-[720px] text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
-              404
-            </p>
+            <p className="eyebrow eyebrow-caps">404</p>
             <h1 className="text-[clamp(40px,7vw,72px)] font-black leading-none tracking-[-2px] mb-6">
               Page not
               <br />

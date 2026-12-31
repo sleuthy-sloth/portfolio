@@ -17,14 +17,14 @@ export default function Error({
   return (
     <main className="flex-1 flex items-center justify-center px-6 pt-[calc(var(--nav-height)+48px)] pb-24" id="main-content">
       <div className="max-w-[480px] text-center">
-        <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
-          Error
-        </p>
+        <p className="eyebrow eyebrow-caps">Error</p>
         <h1 className="text-[clamp(28px,4vw,40px)] font-black leading-none tracking-[-1px] mb-4">
-          Something went wrong
+          This page failed to load
         </h1>
         <p className="text-[15px] leading-relaxed text-[var(--color-text-muted)] mb-8">
-          An unexpected error occurred. Try again, or go back to the home page.
+          Something on this page broke before it could finish loading. Try
+          again — if it keeps happening, head back home and use the links
+          there to reach the same content.
         </p>
         <div className="flex flex-wrap gap-4 justify-center">
           <button

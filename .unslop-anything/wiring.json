@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "targets": [
+    "src/app/page.tsx",
+    "src/app/contact/page.tsx",
+    "src/app/error.tsx",
+    "src/components/ContactForm.tsx",
+    "src/components/ThemeToggle.tsx",
+    "src/app/resume/page.tsx",
+    "src/app/not-found.tsx"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "src/app/page.tsx",
+      "file": "src/app/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 61,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/resume",
+      "line": 92,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/projects",
+      "line": 98,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/sleuthy-sloth",
+      "line": 104,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.linkedin.com/in/steven-koehl",
+      "line": 112,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 171,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/projects",
+      "line": 250,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 298,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/education",
+      "line": 368,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/about",
+      "line": 400,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/contact",
+      "line": 426,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/resume",
+      "line": 432,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 26,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 27,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/projects",
+      "line": 28,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/education",
+      "line": 29,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/about",
+      "line": 30,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/writing",
+      "line": 31,
+      "file": "src/app/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/contact/page.tsx",
+      "file": "src/app/contact/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 28,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "mailto:contact@stevenkoehl.com",
+      "line": 61,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.linkedin.com/in/steven-koehl",
+      "line": 67,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "https://github.com/sleuthy-sloth",
+      "line": 75,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/resume",
+      "line": 83,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 15,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 16,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/projects",
+      "line": 17,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/education",
+      "line": 18,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/about",
+      "line": 19,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/writing",
+      "line": 20,
+      "file": "src/app/contact/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/error.tsx",
+      "file": "src/app/error.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick reset",
+      "line": 31,
+      "file": "src/app/error.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 18,
+      "file": "src/app/error.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 37,
+      "file": "src/app/error.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ContactForm.tsx",
+      "file": "src/components/ContactForm.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 74,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 90,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "message",
+      "line": 105,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 69,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "name",
+      "line": 75,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "email",
+      "line": 91,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "message",
+      "line": 106,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "mailto:contact@stevenkoehl.com",
+      "line": 57,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ThemeToggle.tsx",
+      "file": "src/components/ThemeToggle.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick toggle",
+      "line": 24,
+      "file": "src/components/ThemeToggle.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/resume/page.tsx",
+      "file": "src/app/resume/page.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 28,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 65,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 15,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/experience",
+      "line": 16,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/projects",
+      "line": 17,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/education",
+      "line": 18,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/about",
+      "line": 19,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/writing",
+      "line": 20,
+      "file": "src/app/resume/page.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/app/not-found.tsx",
+      "file": "src/app/not-found.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "main-content",
+      "line": 13,
+      "file": "src/app/not-found.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "/",
+      "line": 29,
+      "file": "src/app/not-found.tsx"
+    }
+  ]
+}
