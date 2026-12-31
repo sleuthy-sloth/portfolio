@@ -9,6 +9,7 @@ Top tasks (site that persuades):
 Brand decisions (do not re-flag):
 - Warm paper `#F2F0E9` + deep navy `#1F3864` (engineering), gold `#C5A66A` on midnight `#0d1b2a` (writing). Sharp corners, 2px-bordered rectangular buttons. Inter + Source Serif 4 + IBM Plex Mono.
 - Dark mode is a real palette via `[data-theme="dark"]` (not inversion); navy flips to light steel blue for contrast.
+- Display type at weight 900 (`font-black`) for page H1/H2s is the brand's voice on this persuasion site (e.g. error.tsx, not-found.tsx, ContactForm success heading). This is a site that persuades, not an app screen; 900 is kept deliberately. Accepted — not a heavy-weight tell. Revisit only if the brand changes.
 - Stats `18+ / $35M / $7M / 800+ / 92%` are owner-supplied resume facts, repeated consistently on home, experience, and about. Home hedges them ("Each figure comes from a documented assignment"). Accepted — not invented-stat. Revisit only if the resume changes.
 
 Accepted exceptions:
