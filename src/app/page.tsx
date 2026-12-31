@@ -427,12 +427,13 @@ export default function HomePage() {
                 >
                   Get in Touch
                 </Link>
-                <Link
-                  href="/resume"
+                <a
+                  href="/assets/Steven-Koehl-Resume.pdf"
+                  download
                   className="inline-block border-2 border-[var(--color-dark-border)] text-[var(--color-dark-text)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:border-[var(--color-dark-text)] hover:text-white transition-colors"
                 >
-                  Download Resume
-                </Link>
+                  Download Resume (PDF)
+                </a>
               </div>
             </ScrollReveal>
           </div>

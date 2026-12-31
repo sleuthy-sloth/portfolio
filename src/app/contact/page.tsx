@@ -77,12 +77,13 @@ export default function ContactPage() {
                     >
                       GitHub
                     </a>
-                    <Link
-                      href="/resume"
+                    <a
+                      href="/assets/Steven-Koehl-Resume.pdf"
+                      download
                       className="block text-[var(--color-accent)] hover:underline"
                     >
                       Resume (PDF)
-                    </Link>
+                    </a>
                   </div>
                 </ScrollReveal>
               </div>
