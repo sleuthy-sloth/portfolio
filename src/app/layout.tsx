@@ -143,8 +143,9 @@ export default function RootLayout({
             }),
           }}
         />
-        {/* Skip-to-content for keyboard users */}
-        <style>{`#skip-link:focus { top: 8px; }`}</style>
+        {/* Skip-to-content for keyboard users. Focus reveals it with a
+            transform (cheap) instead of animating `top` (layout). */}
+        <style>{`#skip-link:focus { transform: translateY(calc(100% + 8px)); }`}</style>
         {/* PWA manifest */}
         <link rel="manifest" href="/manifest.json" />
         {/* Without JS the reveal wrappers would stay at opacity 0. */}
@@ -158,7 +159,7 @@ export default function RootLayout({
         <a
           id="skip-link"
           href="#main-content"
-          className="sr-only absolute top-[-100px] left-4 z-[100] bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-3 rounded text-sm font-bold focus:not-sr-only focus:static transition-[top] duration-100"
+          className="-translate-y-[calc(100%+8px)] absolute top-0 left-4 z-[100] bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-3 rounded text-sm font-bold focus:not-sr-only focus:static focus:translate-y-0 transition-transform duration-100"
         >
           Skip to main content
         </a>

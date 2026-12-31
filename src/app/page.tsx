@@ -79,22 +79,28 @@ export default function HomePage() {
                 </p>
               </ScrollReveal>
               <ScrollReveal delay={0.25}>
-                <p className="mb-6 text-[12px] font-bold uppercase tracking-[1.5px] text-[var(--color-text-muted)] md:mb-10 md:text-[13px] md:tracking-[2px]">
-                  U.S. Air Force Technical Sergeant &middot; M.S. Aeronautical Engineering &middot; Engineering &amp; Technical Leadership (primary) &middot; Software &amp; Emerging Technology (secondary)
-                </p>
+                <ul className="mb-6 flex flex-wrap gap-x-4 gap-y-1 text-[12px] font-bold uppercase tracking-[1.5px] text-[var(--color-text-muted)] md:mb-10 md:text-[13px] md:tracking-[2px]">
+                  <li>U.S. Air Force Technical Sergeant</li>
+                  <li aria-hidden="true" className="hidden sm:inline">&middot;</li>
+                  <li>M.S. Aeronautical Engineering</li>
+                  <li aria-hidden="true" className="hidden sm:inline">&middot;</li>
+                  <li>Engineering &amp; Technical Leadership (primary)</li>
+                  <li aria-hidden="true" className="hidden sm:inline">&middot;</li>
+                  <li>Software &amp; Emerging Technology (secondary)</li>
+                </ul>
               </ScrollReveal>
               <ScrollReveal delay={0.3}>
                 <div className="grid grid-cols-2 gap-3 sm:max-w-[520px]">
                   <a
                     href="/assets/Steven-Koehl-Resume.pdf"
                     download
-                    className="block w-full text-center bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:opacity-85 transition-opacity"
+                    className="block w-full text-center bg-[var(--color-accent-btn)] text-[var(--color-accent-btn-fg)] px-4 py-3 text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[2px] hover:opacity-85 transition-opacity"
                   >
                     Download Resume (PDF)
                   </a>
                   <Link
                     href="/projects"
-                    className="block w-full text-center border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-4 py-3 text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
                   >
                     View Projects
                   </Link>
@@ -102,7 +108,7 @@ export default function HomePage() {
                     href="https://github.com/sleuthy-sloth"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-3 text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
                   >
                     GitHub
                   </a>
@@ -110,7 +116,7 @@ export default function HomePage() {
                     href="https://www.linkedin.com/in/steven-koehl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-border)] text-[var(--color-text-muted)] px-4 py-3 text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-[2px] hover:border-[var(--color-text)] hover:text-[var(--color-text)] transition-colors"
                   >
                     LinkedIn
                   </a>

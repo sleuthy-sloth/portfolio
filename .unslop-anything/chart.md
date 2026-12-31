@@ -13,7 +13,7 @@ Brand decisions (do not re-flag):
 - Stats `18+ / $35M / $7M / 800+ / 92%` are owner-supplied resume facts, repeated consistently on home, experience, and about. Home hedges them ("Each figure comes from a documented assignment"). Accepted — not invented-stat. Revisit only if the resume changes.
 
 Accepted exceptions:
-- Square project screenshots in `ProjectCard`/`ProjectTile` scale slightly on hover (`group-hover:scale-[1.03]` inside `overflow-hidden`). Contained zoom, not layout shift. Accepted as a contained hover effect.
+- Project screenshots in `ProjectTile` scale slightly on hover (`group-hover:scale-[1.03]` inside `overflow-hidden` in `src/components/ProjectTile.tsx:44`). Contained zoom on the image only, no layout shift, no card growth. Accepted hover-scale brand exception (detector hit at ProjectTile.tsx:44). The deleted `ProjectCard` is gone; this now applies to `ProjectTile` only.
 
 Off limits:
 - Do not change navigation structure, routes, or the navy/paper/gold identity without asking.
