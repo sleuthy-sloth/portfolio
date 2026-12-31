@@ -35,7 +35,7 @@ export default function Error({
           </button>
           <Link
             href="/"
-            className="inline-block border-2 border-[var(--color-text)] text-[var(--color-text)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-text)] hover:text-white transition-colors"
+            className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent-btn)] hover:text-[var(--color-accent-btn-fg)] transition-colors"
           >
             Go Home
           </Link>

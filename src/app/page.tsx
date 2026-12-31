@@ -63,11 +63,10 @@ export default function HomePage() {
         <section className="px-6 pb-16 pt-[calc(var(--nav-height)+20px)] md:pb-20 md:pt-[calc(var(--nav-height)+64px)]">
           <div className="mx-auto grid max-w-[1100px] grid-cols-1 items-center gap-6 md:grid-cols-[1fr_260px] md:gap-12">
             <div>
-              <ScrollReveal>
-                <p className="eyebrow">Engineering complex systems. Building practical solutions.</p>
-              </ScrollReveal>
+              {/* Eyebrow removed: the name carries the hero. The credential
+                  line below the bio does the orienting work instead. */}
               <ScrollReveal delay={0.1}>
-                <h1 className="text-[clamp(40px,7vw,76px)] font-black leading-[0.95] tracking-[-2px] mb-6">
+                <h1 className="text-[clamp(44px,8vw,84px)] font-black leading-[0.95] tracking-[-2px] mb-6">
                   Steven Koehl
                 </h1>
               </ScrollReveal>
@@ -95,7 +94,7 @@ export default function HomePage() {
                   </a>
                   <Link
                     href="/projects"
-                    className="block w-full text-center border-2 border-[var(--color-text)] text-[var(--color-text)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
+                    className="block w-full text-center border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-4 py-[13px] text-[10px] font-bold uppercase tracking-[1.5px] sm:px-7 sm:py-[14px] sm:text-xs sm:tracking-[2px] hover:bg-[var(--color-text)] hover:text-[var(--color-bg)] transition-colors"
                   >
                     View Projects
                   </Link>

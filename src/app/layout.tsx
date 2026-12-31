@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import RootClient from "./RootClient";
+import CommandPalette from "@/components/CommandPalette";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -162,6 +163,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <RootClient>{children}</RootClient>
+        <CommandPalette />
       </body>
     </html>
   );

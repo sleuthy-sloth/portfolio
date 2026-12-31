@@ -75,7 +75,7 @@ export default async function ProjectCaseStudy({
         <section className="bg-[var(--color-bg-alt)] pt-[calc(var(--nav-height)+64px)] pb-16 px-6">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 {project.category}
               </p>
             </ScrollReveal>
@@ -151,7 +151,7 @@ export default async function ProjectCaseStudy({
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Problem
               </p>
             </ScrollReveal>
@@ -172,7 +172,7 @@ export default async function ProjectCaseStudy({
         <section className="bg-[var(--color-bg-alt)] px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Objectives
               </p>
             </ScrollReveal>
@@ -198,7 +198,7 @@ export default async function ProjectCaseStudy({
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 My role
               </p>
             </ScrollReveal>
@@ -219,7 +219,7 @@ export default async function ProjectCaseStudy({
         <section className="bg-[var(--color-bg-alt)] px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Technical approach
               </p>
             </ScrollReveal>
@@ -245,7 +245,7 @@ export default async function ProjectCaseStudy({
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Challenges
               </p>
             </ScrollReveal>
@@ -273,7 +273,7 @@ export default async function ProjectCaseStudy({
         <section className="bg-[var(--color-bg-alt)] px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Results
               </p>
             </ScrollReveal>

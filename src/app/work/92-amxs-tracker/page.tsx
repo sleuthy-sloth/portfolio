@@ -63,7 +63,7 @@ export default function AmxsTrackerPage() {
         <section className="bg-[var(--color-bg-alt)] pt-[calc(var(--nav-height)+64px)] pb-16 px-6">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Maintenance Operations / Full-Stack
               </p>
             </ScrollReveal>
@@ -102,7 +102,7 @@ export default function AmxsTrackerPage() {
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Overview
               </p>
             </ScrollReveal>
@@ -150,7 +150,7 @@ export default function AmxsTrackerPage() {
         <section className="bg-[var(--color-bg-alt)] px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Capabilities
               </p>
             </ScrollReveal>
@@ -179,7 +179,7 @@ export default function AmxsTrackerPage() {
         <section className="px-6 py-24">
           <div className="mx-auto max-w-[900px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Under the Hood
               </p>
             </ScrollReveal>
@@ -208,7 +208,7 @@ export default function AmxsTrackerPage() {
         <section className="bg-[var(--color-bg-alt)] px-6 py-24">
           <div className="mx-auto max-w-[900px] text-center">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Try It
               </p>
             </ScrollReveal>
@@ -224,7 +224,7 @@ export default function AmxsTrackerPage() {
                   href="https://sleuthy-sloth.github.io/92-AMXS-Tracker/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block border-2 border-[var(--color-text)] text-[var(--color-text)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-text)] hover:text-white transition-colors"
+                  className="inline-block border-2 border-[var(--color-accent)] text-[var(--color-accent)] px-7 py-[14px] text-xs font-bold uppercase tracking-[2px] hover:bg-[var(--color-accent-btn)] hover:text-[var(--color-accent-btn-fg)] transition-colors"
                 >
                   Live Demo
                 </a>

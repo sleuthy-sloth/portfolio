@@ -59,7 +59,10 @@ export default function ProjectTile({
             )}
           </div>
 
-          <h3 className="mb-3 text-xl font-bold">{project.name}</h3>
+          {/* h2, not h3: on /projects this follows the page H1 directly
+              (Lighthouse heading-order); on home it sits under the
+              "Selected Work" H2, so it stays sequential there too. */}
+          <h2 className="mb-3 text-xl font-bold">{project.name}</h2>
 
           <p className="mb-5 flex-1 text-[15px] leading-relaxed text-[var(--color-text-muted)]">
             {project.oneLine}

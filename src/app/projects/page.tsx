@@ -30,7 +30,7 @@ export default function ProjectsPage() {
         <section className="px-6 pt-[calc(var(--nav-height)+64px)] pb-24">
           <div className="mx-auto max-w-[1100px]">
             <ScrollReveal>
-              <p className="text-[11px] font-bold uppercase tracking-[3px] text-[var(--color-accent)] mb-5">
+              <p className="eyebrow eyebrow-caps">
                 Projects
               </p>
             </ScrollReveal>
